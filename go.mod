@@ -3,7 +3,7 @@ module github.com/privatebox/privatebox-cli
 go 1.27.3
 
 require (
-	github.com/zalando/go-keyring v0.2.8
+	github.com/zalando/go-keyring v0.2.9
 	golang.org/x/term v0.47.0
 )
 
